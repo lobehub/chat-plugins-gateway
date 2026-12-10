@@ -63,6 +63,7 @@
     "@vercel/node": "^2",
     "@vitest/coverage-v8": "0.34.6",
     "commitlint": "^17",
+    "conventional-changelog-gitmoji-config": "^1.5.2",
     "cross-env": "^7",
     "eslint": "^8",
     "father": "4.3.1",
